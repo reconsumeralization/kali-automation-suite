@@ -1,0 +1,159 @@
+MIT License with Security Testing Disclaimer
+
+Copyright (c) 2024 Kali Automation Suite Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+                        SECURITY TESTING DISCLAIMER
+================================================================================
+
+IMPORTANT LEGAL NOTICE:
+
+This software is designed for AUTHORIZED security testing and research purposes
+only. By using this software, you agree to the following terms:
+
+1. AUTHORIZATION REQUIREMENT
+   You MUST obtain explicit written authorization before testing any computer
+   system, network, application, or infrastructure that you do not own or have
+   explicit permission to test.
+
+2. LEGAL COMPLIANCE
+   You are solely responsible for complying with all applicable local, state,
+   federal, and international laws and regulations, including but not limited to:
+   - Computer Fraud and Abuse Act (CFAA) - 18 U.S.C. § 1030
+   - General Data Protection Regulation (GDPR)
+   - Computer Misuse Act 1990 (UK)
+   - Budapest Convention on Cybercrime
+   - All other relevant cybercrime and data protection laws
+
+3. PROHIBITED USE
+   You may NOT use this software to:
+   - Access computer systems without authorization
+   - Cause damage, disruption, or denial of service
+   - Access, modify, or delete data without permission
+   - Violate privacy rights or data protection laws
+   - Engage in any illegal activity
+
+4. INTENDED USE
+   This software is intended ONLY for:
+   - Security testing of systems you own
+   - Authorized penetration testing engagements (with signed contracts)
+   - Bug bounty programs (within defined scope)
+   - Educational purposes in controlled lab environments
+   - Security research on your own infrastructure
+
+5. NO LIABILITY
+   The authors, contributors, and copyright holders of this software:
+   - Accept NO liability for misuse of this software
+   - Accept NO liability for damage caused by this software
+   - Accept NO responsibility for legal consequences of your use
+   - Provide NO guarantees about the effectiveness or safety of this software
+   - Make NO warranties about fitness for any particular purpose
+
+6. USER RESPONSIBILITY
+   By using this software, you acknowledge that:
+   - YOU are solely responsible for obtaining proper authorization
+   - YOU are solely responsible for complying with applicable laws
+   - YOU assume all legal, financial, and criminal liability for your use
+   - YOU understand that unauthorized access is a serious crime
+   - YOU will indemnify and hold harmless the authors and contributors
+
+7. CONSEQUENCES OF MISUSE
+   Misuse of this software may result in:
+   - Federal criminal prosecution and imprisonment
+   - Civil lawsuits and significant financial damages
+   - Permanent criminal record
+   - Professional sanctions and loss of security clearances
+   - International extradition and prosecution
+
+8. NO AUTHORIZATION GRANTED
+   This license does NOT grant you authorization to test any systems.
+   Authorization must be obtained separately from system owners.
+
+9. EDUCATIONAL PURPOSE
+   This software is provided for educational purposes to help security
+   professionals learn about security testing methodologies. It is not
+   intended to facilitate illegal activity.
+
+10. ACCEPTANCE
+    By downloading, installing, copying, or using this software, you
+    acknowledge that you have read this disclaimer, understand it, and
+    agree to be bound by its terms.
+
+================================================================================
+
+IF YOU DO NOT AGREE TO THESE TERMS, DO NOT USE THIS SOFTWARE.
+
+IF YOU ARE UNCERTAIN ABOUT YOUR LEGAL RIGHT TO USE THIS SOFTWARE FOR
+A PARTICULAR PURPOSE, CONSULT WITH A QUALIFIED ATTORNEY BEFORE PROCEEDING.
+
+THE AUTHORS STRONGLY DISCOURAGE ANY USE OF THIS SOFTWARE THAT VIOLATES
+APPLICABLE LAWS OR REGULATIONS.
+
+================================================================================
+                              THIRD-PARTY TOOLS
+================================================================================
+
+This software integrates and automates the following third-party tools,
+each with their own licenses and terms of use:
+
+- Amass (Apache 2.0)
+- Subfinder (MIT)
+- Nmap (Nmap Public Source License)
+- WhatWeb (GPL-2.0)
+- Nuclei (MIT)
+- Gobuster (Apache 2.0)
+- ffuf (MIT)
+- Nikto (GPL-2.0)
+- WPScan (Custom License - see wpscan.com)
+- wafw00f (BSD 3-Clause)
+- SQLMap (GPL-2.0)
+
+Users must comply with the individual licenses of these tools.
+The authors of Kali Automation Suite are not responsible for the
+licensing terms or behavior of third-party tools.
+
+================================================================================
+                           JURISDICTIONAL NOTICE
+================================================================================
+
+This software may be subject to export control regulations in various
+jurisdictions. It is your responsibility to determine whether you may
+legally download, use, or distribute this software in your jurisdiction.
+
+Some countries prohibit the possession or use of security testing tools.
+Verify local laws before downloading or using this software.
+
+================================================================================
+
+For questions about licensing, contact: [YOUR_EMAIL]
+
+For security vulnerabilities in this software, see SECURITY.md
+
+For usage guidelines and authorization requirements, see
+AUTHORIZATION_REQUIREMENTS.md
+
+================================================================================
+
+REMEMBER: WITH GREAT POWER COMES GREAT RESPONSIBILITY.
+
+Use this software ethically, legally, and responsibly.
+
+================================================================================
